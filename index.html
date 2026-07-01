@@ -1,55 +1,46 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>NR Soluções em Excel</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
 <style>
-*{margin:0;padding:0;box-sizing:border-box}body{font-family:Poppins,sans-serif;background:#08121a;color:#fff;scroll-behavior:smooth}
-header{position:fixed;top:0;width:100%;display:flex;justify-content:space-between;align-items:center;padding:18px 8%;background:rgba(8,18,26,.75);backdrop-filter:blur(10px);z-index:9}
-nav a{color:#fff;text-decoration:none;margin-left:22px}
-.hero{min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:120px 20px;background:linear-gradient(135deg,#0b5d3f,#0d7c6a,#143f7d);background-size:300% 300%;animation:bg 10s ease infinite}
-@keyframes bg{50%{background-position:100% 50%}}
-.hero h1{font-size:3.8rem}.hero p{max-width:700px;margin:20px auto;font-size:1.2rem}
-.btn{display:inline-block;background:#22c55e;color:#fff;padding:16px 38px;border-radius:40px;text-decoration:none;font-weight:700;transition:.3s}
-.btn:hover{transform:translateY(-4px);box-shadow:0 12px 30px rgba(0,0,0,.3)}
-section{padding:90px 8%}h2{text-align:center;margin-bottom:50px;font-size:2.4rem}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:25px}
-.card{background:rgba(255,255,255,.08);backdrop-filter:blur(8px);padding:28px;border-radius:18px;transition:.35s}
-.card:hover{transform:translateY(-10px)}
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:20px;text-align:center}
-.stat{background:#102633;padding:30px;border-radius:16px}.num{font-size:2.4rem;font-weight:800;color:#22c55e}
-.cta{text-align:center;background:linear-gradient(135deg,#16a34a,#0f766e);border-radius:24px;padding:60px}
-footer{text-align:center;padding:35px;background:#061018}
-.whats{position:fixed;right:25px;bottom:25px;background:#25D366;color:#fff;padding:18px 22px;border-radius:50px;text-decoration:none;font-weight:700}
-</style>
-</head>
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{font-family:Poppins,sans-serif;background:#07131d;color:#fff}
+header{position:fixed;top:0;width:100%;display:flex;justify-content:space-between;align-items:center;padding:16px 6%;background:rgba(7,19,29,.8);backdrop-filter:blur(12px);z-index:10}
+.logo{font-weight:800;color:#5ef38c}.menu a{color:#fff;text-decoration:none;margin-left:18px}
+.hero{min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:100px 20px;background:linear-gradient(-45deg,#0a5f45,#116d89,#17315c,#1f8f5b);background-size:400% 400%;animation:g 12s infinite}
+@keyframes g{0%,100%{background-position:0 50%}50%{background-position:100% 50%}}
+.hero h1{font-size:clamp(2.2rem,6vw,4.5rem)}.hero p{max-width:760px;margin:20px auto;font-size:1.1rem}
+.btn{display:inline-block;padding:16px 34px;background:#22c55e;border-radius:40px;color:#fff;text-decoration:none;font-weight:700;box-shadow:0 10px 30px rgba(34,197,94,.35)}
+section{padding:80px 6%}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px}
+.card{background:rgba(255,255,255,.08);padding:28px;border-radius:18px;backdrop-filter:blur(10px);transition:.3s}.card:hover{transform:translateY(-8px)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}.stat{text-align:center;background:#102434;padding:25px;border-radius:16px}
+.stat b{display:block;font-size:2rem;color:#54ff8f}
+footer{padding:35px;text-align:center;background:#061018}
+.whats{position:fixed;right:18px;bottom:18px;background:#25D366;color:#fff;padding:16px 20px;border-radius:999px;text-decoration:none;font-weight:700}
+@media(max-width:768px){
+.menu{display:none}
+header{padding:14px 20px}
+.hero{padding-top:120px}
+.hero p{font-size:1rem}
+.btn{width:100%;max-width:320px}
+.stats{grid-template-columns:1fr 1fr}
+}
+</style></head>
 <body>
-<header><h2>NR Excel</h2><nav><a href="#servicos">Serviços</a><a href="#sobre">Sobre</a><a href="#contato">Contato</a></nav></header>
-
-<section class="hero">
-<div>
-<h1>Transformando processos em resultados.</h1>
-<p>Automações em Excel, VBA, Power Query, Dashboards e Consultoria para empresas que desejam produtividade e decisões inteligentes.</p>
-<a class="btn" href="https://wa.me/5589981048607">Solicitar Orçamento</a>
-</div>
-</section>
-
-<section id="servicos">
-<h2>Soluções Inteligentes</h2>
-<div class="grid">
-<div class="card"><h3>⚙ Automação</h3><p>Elimine tarefas repetitivas com VBA e Power Query.</p></div>
-<div class="card"><h3>📊 Dashboards</h3><p>Painéis modernos para tomada de decisão.</p></div>
-<div class="card"><h3>📈 Indicadores</h3><p>KPIs personalizados para sua empresa.</p></div>
-<div class="card"><h3>🤝 Consultoria</h3><p>Mais de 12 anos criando soluções em Excel.</p></div>
-</div>
-</section>
-
-<section id="sobre">
-<h2>Números que geram confiança</h2>
+<header><div class="logo">NR Soluções em Excel</div><nav class="menu"><a href="#servicos">Serviços</a><a href="#numeros">Resultados</a><a href="#contato">Contato</a></nav></header>
+<section class="hero"><div><h1>Transformando processos em resultados.</h1><p>Automações em Excel, VBA, Power Query, Dashboards e soluções inteligentes para empresas.</p><a class="btn" href="https://wa.me/5589981048607">Solicitar Orçamento</a></div></section>
+<section id="servicos"><h2 style="text-align:center;margin-bottom:30px">Nossas Soluções</h2><div class="cards">
+<div class="card"><h3>⚙ Automação</h3><p>Reduza tarefas repetitivas.</p></div>
+<div class="card"><h3>📊 Dashboards</h3><p>Indicadores em tempo real.</p></div>
+<div class="card"><h3>📈 Power Query</h3><p>Tratamento inteligente de dados.</p></div>
+<div class="card"><h3>💼 Consultoria</h3><p>Mais de 12 anos de experiência.</p></div>
+</div></section>
+<section id="numeros"><div class="stats">
+<div class="stat"><b>12+</b>Anos</div><div class="stat"><b>300+</b>Projetos</div><div class="stat"><b>98%</b>Satisfação</div><div class="stat"><b>24h</b>Suporte</div>
+</div></section>
+<footer id="contato"><h3>Neidivan Ribeiro</h3><p>NR Soluções em Excel</p><p>WhatsApp: (89) 98104-8607</p></footer>
+<a class="whats" href="https://wa.me/5589981048607">WhatsApp</a>
+</body></html>
 <div class="stats">
 <div class="stat"><div class="num">12+</div><p>Anos</p></div>
 <div class="stat"><div class="num">300+</div><p>Projetos</p></div>
